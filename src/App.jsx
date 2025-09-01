@@ -62,13 +62,13 @@ function App() {
       <h1 className="text-3xl font-bold mb-6 text-center">Shopping cart!</h1>
 
       {/* PRODUCTS */}
-      <div className="bg-white shadow-md rounded-xl p-6 max-w-2xl mx-auto mb-10">
-        <h2 className="text-lg font-semibold mb-3">Products</h2>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <div className="bg-white shadow-md rounded-xl p-6 max-w-4xl mx-auto mb-10">
+        <h2 className="text-lg font-semibold mb-4">Products</h2>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
           {products.map((product) => (
             <div
               key={product.id}
-              className="bg-gray-50 border shadow-md rounded-xl p-5 flex flex-col items-center"
+              className="bg-gray-50 border shadow-md rounded-xl p-4 flex flex-col items-center"
             >
               <h2 className="text-lg font-semibold">{product.name}</h2>
               <p className="text-gray-500">{formatRs(product.price)}</p>
